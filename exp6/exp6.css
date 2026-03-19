@@ -16,7 +16,7 @@ body {
 button {
     padding: 8px 12px;
     margin: 5px;
-    background-color: #ee9f27;
+    background-color: olivedrab;
     color: white;
     border: none;
     border-radius: 5px;
@@ -24,7 +24,7 @@ button {
 }
 
 button:hover {
-    background-color: #a1b300;
+    background-color: darkolivegreen;
 }
 
 input {
